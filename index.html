@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ประกันอุ่นใจ & คู่มือการดูแลเครื่องฉลุกระดาษลัง CS-325</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Prompt & Sarabun -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Sarabun', sans-serif;
+        }
+        .font-prompt {
+            font-family: 'Prompt', sans-serif;
+        }
+        /* Custom scrollbar for a cleaner look */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex justify-center">
+
+    <!-- Container wrapper optimized for LINE app viewport / Mobile screen -->
+    <div class="w-full max-w-md bg-white min-h-screen shadow-2xl flex flex-col relative overflow-x-hidden">
+        
+        <!-- HEADER HERO BANNER -->
+        <div class="bg-gradient-to-br from-blue-900 to-indigo-950 text-white p-6 pb-8 relative rounded-b-[2rem] shadow-lg">
+            <div class="absolute top-4 right-4 bg-emerald-500 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider font-prompt shadow-sm">
+                Official Guide
+            </div>
+            <div class="mt-4">
+                <p class="text-blue-300 text-xs font-semibold tracking-widest uppercase font-prompt">Cardboard Shredder</p>
+                <h1 class="text-2xl font-bold font-prompt mt-1 leading-tight">Model CS-325 / CS-325 Pro</h1>
+                <p class="text-slate-200 text-xs mt-2 font-light">เงื่อนไขการรับประกันสินค้าและคู่มือดูแลรักษาเครื่องอย่างถูกวิธี</p>
+            </div>
+
+            <!-- Trust Badge Card Grid -->
+            <div class="grid grid-cols-3 gap-2 mt-5">
+                <div class="bg-white/10 backdrop-blur-sm p-2.5 rounded-xl border border-white/10 text-center">
+                    <div class="text-emerald-400 flex justify-center mb-1"><i data-lucide="shield-check" class="w-5 h-5"></i></div>
+                    <p class="text-[10px] text-slate-300">รับประกัน</p>
+                    <p class="text-xs font-bold text-white font-prompt">12 เดือน</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm p-2.5 rounded-xl border border-white/10 text-center">
+                    <div class="text-amber-400 flex justify-center mb-1"><i data-lucide="refresh-cw" class="w-5 h-5"></i></div>
+                    <p class="text-[10px] text-slate-300">พบปัญหาเปลี่ยนใหม่</p>
+                    <p class="text-xs font-bold text-white font-prompt">ใน 7 วัน</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm p-2.5 rounded-xl border border-white/10 text-center">
+                    <div class="text-sky-400 flex justify-center mb-1"><i data-lucide="truck" class="w-5 h-5"></i></div>
+                    <p class="text-[10px] text-slate-300">มีเครื่องทดแทน</p>
+                    <p class="text-xs font-bold text-white font-prompt">ระหว่างซ่อม</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- STICKY INTERACTIVE TABS -->
+        <div class="sticky top-0 bg-white/95 backdrop-blur-md z-40 border-b border-slate-100 flex justify-around p-1 shadow-sm font-prompt">
+            <button onclick="switchTab('warranty')" id="tab-warranty" class="flex-1 py-3 text-xs font-semibold border-b-2 border-blue-600 text-blue-600 transition-all duration-300 flex flex-col items-center gap-1">
+                <i data-lucide="shield" class="w-4 h-4"></i>
+                <span>สิทธิ์รับประกัน</span>
+            </button>
+            <button onclick="switchTab('care')" id="tab-care" class="flex-1 py-3 text-xs font-semibold border-b-2 border-transparent text-slate-500 hover:text-slate-800 transition-all duration-300 flex flex-col items-center gap-1">
+                <i data-lucide="zap" class="w-4 h-4"></i>
+                <span>8 กฎเหล็กใช้เครื่อง</span>
+            </button>
+            <button onclick="switchTab('parts')" id="tab-parts" class="flex-1 py-3 text-xs font-semibold border-b-2 border-transparent text-slate-500 hover:text-slate-800 transition-all duration-300 flex flex-col items-center gap-1">
+                <i data-lucide="settings" class="w-4 h-4"></i>
+                <span>อะไหล่ & บริการ</span>
+            </button>
+        </div>
+
+        <!-- MAIN DYNAMIC CONTENT CONTAINER -->
+        <main class="flex-1 p-5 pb-24">
+
+            <!-- ================= TAB 1: WARRANTY ================= -->
+            <section id="content-warranty" class="space-y-6 transition-all duration-300">
+                
+                <!-- Quick Headline -->
+                <div class="bg-gradient-to-r from-blue-50 to-indigo-50 border-l-4 border-blue-600 p-4 rounded-r-xl">
+                    <p class="text-xs font-bold text-blue-900 font-prompt uppercase">ยินดีด้วยกับการสั่งซื้อ!</p>
+                    <p class="text-xs text-slate-600 mt-1">เพื่อให้คุณได้รับสิทธิ์ดูแลที่คุ้มค่าสูงสุด โปรดศึกษาขอบเขตการรับประกันสินค้าด้านล่างนี้</p>
+                </div>
+
+                <!-- Coverage Sections -->
+                <div>
+                    <h3 class="font-prompt text-sm font-bold text-slate-800 mb-3 flex items-center gap-2">
+                        <span class="w-1.5 h-4 bg-emerald-500 rounded-full"></span>
+                        กรณีที่อยู่ในการรับประกัน (ฟรีค่าอะไหล่ & ค่าแรง)
+                    </h3>
+                    
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-3 p-3 bg-slate-50 rounded-xl hover:bg-slate-100 transition">
+                            <span class="p-1 bg-emerald-100 text-emerald-600 rounded-lg mt-0.5"><i data-lucide="check" class="w-4 h-4"></i></span>
+                            <div>
+                                <h4 class="font-prompt text-xs font-bold text-slate-800">เปลี่ยนเครื่องใหม่ทันทีใน 7 วันแรก</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">หากพบปัญหาจากการผลิต ตัวเครื่องและอุปกรณ์สมบูรณ์ครบกล่อง</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 p-3 bg-slate-50 rounded-xl hover:bg-slate-100 transition">
+                            <span class="p-1 bg-emerald-100 text-emerald-600 rounded-lg mt-0.5"><i data-lucide="check" class="w-4 h-4"></i></span>
+                            <div>
+                                <h4 class="font-prompt text-xs font-bold text-slate-800">ครอบคลุมการทำงานผิดปกติ 12 เดือน</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">เครื่องเปิดไม่ติด, ไฟไม่เข้า, หรือระบบภายในรวน โดยไม่มีรอยเปิดหรืองัดแงะ</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 p-3 bg-slate-50 rounded-xl hover:bg-slate-100 transition">
+                            <span class="p-1 bg-emerald-100 text-emerald-600 rounded-lg mt-0.5"><i data-lucide="check" class="w-4 h-4"></i></span>
+                            <div>
+                                <h4 class="font-prompt text-xs font-bold text-slate-800">มีเครื่องสำรองให้ใช้ฟรีระหว่างซ่อม</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">ไม่ต้องกลัวธุรกิจสะดุด! เรามีเครื่องทดแทนให้คุณใช้แก้ขัดตลอดระยะเวลาซ่อม</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 p-3 bg-slate-50 rounded-xl hover:bg-slate-100 transition">
+                            <span class="p-1 bg-emerald-100 text-emerald-600 rounded-lg mt-0.5"><i data-lucide="check" class="w-4 h-4"></i></span>
+                            <div>
+                                <h4 class="font-prompt text-xs font-bold text-slate-800">รับประกันผลงานซ่อมนาน 90 วัน</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">อุ่นใจยิ่งขึ้นด้วยประกันอาการเดิมหลังงานซ่อมเสร็จสิ้น (ซ่อมเสร็จใน 7 วันทำการ)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exclusions Section -->
+                <div class="bg-rose-50/50 p-4 rounded-2xl border border-rose-100">
+                    <h3 class="font-prompt text-sm font-bold text-rose-800 mb-3 flex items-center gap-2">
+                        <span class="w-1.5 h-4 bg-rose-500 rounded-full"></span>
+                        เงื่อนไขที่ "อยู่นอกเหนือ" การรับประกัน
+                    </h3>
+                    <ul class="space-y-2 text-xs text-slate-600">
+                        <li class="flex items-start gap-2">
+                            <span class="text-rose-500 mt-0.5">•</span>
+                            <span><strong>การใช้งานผิดประเภท:</strong> นำไปใส่โลหะ, วัสดุแข็ง หรือกระดาษที่อ่อนเกินไป (ส่งผลให้กระดาษติดในเครื่อง)</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-rose-500 mt-0.5">•</span>
+                            <span><strong>ปัญหาไฟฟ้า:</strong> ความเสียหายจากกระแสไฟไม่ปกติ ไฟตก ไฟเกิน หรือฟ้าผ่า</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-rose-500 mt-0.5">•</span>
+                            <span><strong>การดัดแปลงแก้ไข:</strong> มีการงัดแงะ แกะซ่อมแซมเองโดยไม่ใช่ช่างจากศูนย์บริการ</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-rose-500 mt-0.5">•</span>
+                            <span><strong>อะไหล่สิ้นเปลือง:</strong> ชิ้นส่วนที่สึกหรอตามธรรมชาติ (ฟิวส์, ใบมีด, สายไฟ, ลูกปืน ฯลฯ)</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-rose-500 mt-0.5">•</span>
+                            <span><strong>สติกเกอร์ Serial Number:</strong> ต้องไม่ถูกขูด ลบเลือน หรือแก้ไข</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Post-Sale Logistics -->
+                <div class="bg-blue-50/40 p-4 rounded-2xl border border-blue-100">
+                    <h3 class="font-prompt text-xs font-bold text-blue-900 uppercase tracking-wider mb-2 flex items-center gap-1.5">
+                        <i data-lucide="info" class="w-4 h-4 text-blue-600"></i> ข้อตกลงเรื่องค่าขนส่งและบริการนอกสถานที่
+                    </h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        • <strong>กรณีส่งซ่อม:</strong> ลูกค้าเป็นผู้รับผิดชอบค่าขนส่งเครื่องมายังศูนย์บริการ ส่วนขากลับบริษัทคิดค่าขนส่งตามระยะทางจริงผ่านขนส่งเอกชน<br>
+                        • <strong>บริการตรวจเช็คหน้างาน (On-site):</strong> มีค่าบริการ 1,000 บาท/ครั้ง (ไม่รวม VAT และค่าอะไหล่)
+                    </p>
+                </div>
+
+            </section>
+
+            <!-- ================= TAB 2: CARE & USAGE (8 RULES) ================= -->
+            <section id="content-care" class="hidden space-y-6 transition-all duration-300">
+                
+                <!-- Persuasive Banner -->
+                <div class="bg-gradient-to-r from-amber-500 to-orange-600 text-white p-4 rounded-2xl shadow-sm relative overflow-hidden">
+                    <div class="absolute -right-6 -bottom-6 opacity-10">
+                        <i data-lucide="alert-triangle" class="w-32 h-32"></i>
+                    </div>
+                    <div class="relative z-10">
+                        <p class="text-[10px] font-semibold tracking-wider uppercase opacity-90 font-prompt">เคล็ดลับประหยัดค่าซ่อมหลักหมื่น</p>
+                        <h4 class="text-base font-bold font-prompt mt-0.5">มอเตอร์ไหม้/ลูกปืนแตก ป้องกันได้ง่ายๆ!</h4>
+                        <p class="text-xs mt-1.5 opacity-95">กว่า 95% ของเคสเครื่องพังมาจากการใช้งานเกินกำลังและขาดการทำความสะอาด ตรวจเช็ค 8 กฎเหล็กต่อไปนี้เพื่อยืดอายุเครื่องให้ทำงานได้ยาวนาน</p>
+                    </div>
+                </div>
+
+                <!-- 8 Interactive Rules List -->
+                <div class="space-y-4">
+                    <h3 class="font-prompt text-sm font-bold text-slate-800 flex items-center gap-2">
+                        <span class="w-1.5 h-4 bg-amber-500 rounded-full"></span>
+                        8 ข้อพึงระวังในการใช้งานเครื่องฉลุ
+                    </h3>
+
+                    <div class="space-y-3 font-prompt">
+                        <!-- Rule 1 -->
+                        <div class="p-3.5 bg-white border border-slate-150 rounded-2xl flex items-start gap-3 shadow-sm">
+                            <span class="flex-shrink-0 w-7 h-7 bg-indigo-50 text-indigo-600 rounded-full flex items-center justify-center font-bold text-sm">1</span>
+                            <div>
+                                <h4 class="text-xs font-bold text-slate-800">ความหนากระดาษลัง ไม่เกิน 7 มม.</h4>
+                                <p class="text-xs text-slate-500 mt-1 leading-relaxed">หากฝืนใส่กระดาษลังที่หนาเกินไป จะทำให้มอเตอร์ไหม้ ขดลวดชำรุด และส่งผลให้ลูกปืนแตกได้ง่าย</p>
+                            </div>
+                        </div>
+
+                        <!-- Rule 2 -->
+                        <div class="p-3.5 bg-white border border-slate-150 rounded-2xl flex items-start gap-3 shadow-sm">
+                            <span class="flex-shrink-0 w-7 h-7 bg-indigo-50 text-indigo-600 rounded-full flex items-center justify-center font-bold text-sm">2</span>
+                            <div>
+                                <h4 class="text-xs font-bold text-slate-800">กระดาษ 5 ชั้น/แข็งพิเศษ จำกัดเวลา 1 ชม.</h4>
+                                <p class="text-xs text-slate-500 mt-1 leading-relaxed">หากมีความแข็งหรือเป็นชนิด Double Wall ต้องลดเวลาเปิดเครื่องเหลือครั้งละไม่เกิน 1 ชม. และพักเครื่อง 20 นาทีก่อนทำต่อ</p>
+                            </div>
+                        </div>
+
+                        <!-- Rule 3 -->
+                        <div class="p-3.5 bg-white border border-slate-150 rounded-2xl flex items-start gap-3 shadow-sm">
+                            <span class="flex-shrink-0 w-7 h-7 bg-indigo-50 text-indigo-600 rounded-full flex items-center justify-center font-bold text-sm">3</span>
+                            <div>
+                                <h4 class="text-xs font-bold text-slate-800">ใช้งานทั่วไปต่อเนื่องไม่เกิน 2 ชม.</h4>
+                                <p class="text-xs text-slate-500 mt-1 leading-relaxed">หลีกเลี่ยงความร้อนสะสม ให้หยุดพักเครื่องอย่างน้อย 30 นาที ทุกๆ การทำงานต่อเนื่องครบ 2 ชั่วโมง</p>
+                            </div>
+                        </div>
+
+                        <!-- Rule 4 -->
+                        <div class="p-3.5 bg-white border border-slate-150 rounded-2xl flex items-start gap-3 shadow-sm">
+                            <span class="flex-shrink-0 w-7 h-7 bg-indigo-50 text-indigo-600 rounded-full flex items-center justify-center font-bold text-sm">4</span>
+                            <div>
+                                <h4 class="text-xs font-bold text-slate-800">ทำความสะอาดเครื่อง "ทุกวัน" หลังใช้งาน</h4>
+                                <p class="text-xs text-slate-500 mt-1 leading-relaxed">เทเศษกระดาษออกจากถาด และ<strong>ต้องใช้ลมเป่าเศษฝุ่นบริเวณใบมีดฉลุออกให้หมด</strong> เพื่อลดแรงฝืดที่ทำให้มอเตอร์ไหม้หรือฝุ่นเข้าไปติดในตลับลูกปืนจนเกิดเสียงดัง</p>
+                            </div>
+                        </div>
+
+                        <!-- Rule 5 -->
+                        <div class="p-3.5 bg-white border border-slate-150 rounded-2xl flex items-start gap-3 shadow-sm">
+                            <span class="flex-shrink-0 w-7 h-7 bg-indigo-50 text-indigo-600 rounded-full flex items-center justify-center font-bold text-sm">5</span>
+                            <div>
+                                <h4 class="text-xs font-bold text-slate-800">ฟีดกระดาษให้ตรง เว้นขอบด้านใน 5 ซม.</h4>
+                                <p class="text-xs text-slate-500 mt-1 leading-relaxed">วางกระดาษให้ตรง ไม่เอียง และใช้ Guide Bar ช่วยเว้นระยะขอบกระดาษ 5 ซม. ป้องกันกระดาษลังม้วนไปอัดแน่นที่มุมเครื่อง ทำให้ลูกปืนหรือชุดเกียร์พังเสียหาย</p>
+                            </div>
+                        </div>
+
+                        <!-- Rule 6 -->
+                        <div class="p-3.5 bg-white border border-slate-150 rounded-2xl flex items-start gap-3 shadow-sm">
+                            <span class="flex-shrink-0 w-7 h-7 bg-indigo-50 text-indigo-600 rounded-full flex items-center justify-center font-bold text-sm">6</span>
+                            <div>
+                                <h4 class="text-xs font-bold text-slate-800">กรณีกระดาษติดเครื่อง ห้ามฝืนฟีดต่อ!</h4>
+                                <p class="text-xs text-slate-500 mt-1 leading-relaxed">ต้องเคลียร์กระดาษออกทันทีก่อนใช้เครื่องต่อ โดยการบิดสวิตช์ถอยหลัง (Reverse) หรือเปิดฝาเพื่อดึงออกอย่างระมัดระวัง</p>
+                            </div>
+                        </div>
+
+                        <!-- Rule 7 -->
+                        <div class="p-3.5 bg-white border border-slate-150 rounded-2xl flex items-start gap-3 shadow-sm">
+                            <span class="flex-shrink-0 w-7 h-7 bg-indigo-50 text-indigo-600 rounded-full flex items-center justify-center font-bold text-sm">7</span>
+                            <div>
+                                <h4 class="text-xs font-bold text-slate-800">วางเครื่องบนโต๊ะที่มั่นคง แข็งแรง</h4>
+                                <p class="text-xs text-slate-500 mt-1 leading-relaxed">เครื่องมีน้ำหนักถึง 35 กก. โต๊ะรองต้องไม่โยกเยกเพื่อป้องกันเครื่องตกหล่น ซึ่งทำให้เพลาใบมีดบิดเบี้ยว และบอดี้บุบจนบิดรูปเสียรูปทรง</p>
+                            </div>
+                        </div>
+
+                        <!-- Rule 8 -->
+                        <div class="p-3.5 bg-white border border-slate-150 rounded-2xl flex items-start gap-3 shadow-sm">
+                            <span class="flex-shrink-0 w-7 h-7 bg-indigo-50 text-indigo-600 rounded-full flex items-center justify-center font-bold text-sm">8</span>
+                            <div>
+                                <h4 class="text-xs font-bold text-slate-800">หยอดน้ำมันหล่อลื่นลูกปืนทุกๆ 3 เดือน</h4>
+                                <p class="text-xs text-slate-500 mt-1 leading-relaxed">หากใช้เครื่องหนัก แนะนำให้หยอดทุกเดือนด้วยน้ำมันจักร หรือ Silicone Fuser Oil เพื่อช่วยลดเสียงสีกระทบและลดการสะสมของฝุ่นกระดาษ</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- ================= TAB 3: SPARE PARTS & SERVICES ================= -->
+            <section id="content-parts" class="hidden space-y-6 transition-all duration-300">
+                
+                <!-- PM Banner Ad (Convincing customer to buy Maintenance) -->
+                <div class="bg-gradient-to-br from-indigo-900 to-blue-900 text-white p-5 rounded-2xl shadow-md border border-indigo-950">
+                    <span class="text-[9px] bg-indigo-500 text-white font-bold px-2 py-0.5 rounded-full uppercase tracking-wider font-prompt">Recommended</span>
+                    <h3 class="font-prompt text-base font-bold mt-2">บริการตรวจเช็คและบำรุงรักษาเชิงป้องกัน (PM)</h3>
+                    <p class="text-xs text-slate-300 mt-1">ช่วยลดอัตราส่วนเครื่องเสีย ยืดอายุตลับลูกปืนและรักษาประสิทธิภาพใบมีด แนะนำให้ตรวจเช็คสภาพเครื่องทุกๆ 3-6 เดือน</p>
+                    <div class="mt-4 flex items-center justify-between bg-white/10 p-2.5 rounded-xl border border-white/5">
+                        <span class="text-xs text-slate-200">ค่าบริการเพียง</span>
+                        <span class="text-sm font-bold text-amber-400 font-prompt">1,000.- <span class="text-[10px] text-white">/ ครั้ง (ไม่รวม VAT)</span></span>
+                    </div>
+                    <div class="mt-2 text-[10px] text-slate-400 text-center">* มีบริการสอนวิธีดูแลรักษาเบื้องต้นให้ฟรีระหว่างการตรวจเช็ค!</div>
+                </div>
+
+                <!-- Interactive Parts and Cost Estimator Calculator -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+                    <h4 class="font-prompt text-sm font-bold text-slate-800 mb-3 flex items-center gap-1.5">
+                        <i data-lucide="calculator" class="w-4.5 h-4.5 text-blue-600"></i> โปรแกรมประเมินราคากลางอะไหล่ & บริการ
+                    </h4>
+                    <p class="text-xs text-slate-500 mb-4">ลองติ๊กเลือกรายการอะไหล่หรือบริการที่ต้องการด้านล่าง เพื่อคำนวณงบประมาณเบื้องต้น</p>
+                    
+                    <div class="space-y-3">
+                        <!-- Bearing -->
+                        <label class="flex items-center justify-between p-3 bg-white rounded-xl border border-slate-150 cursor-pointer hover:bg-blue-50/20 transition">
+                            <div class="flex items-center gap-3">
+                                <input type="checkbox" onchange="calculateTotal()" value="700" class="part-checkbox w-4.5 h-4.5 text-blue-600 border-slate-300 rounded focus:ring-blue-500">
+                                <div>
+                                    <p class="text-xs font-bold text-slate-800">ตลับลูกปืน NATR 6 PPA</p>
+                                    <p class="text-[10px] text-slate-500 mt-0.5">เปลี่ยนเมื่อมีอาการชำรุดหรือฝุ่นอุดตัน</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-bold text-slate-700 font-prompt">700.-</span>
+                        </label>
+
+                        <!-- Fuse -->
+                        <label class="flex items-center justify-between p-3 bg-white rounded-xl border border-slate-150 cursor-pointer hover:bg-blue-50/20 transition">
+                            <div class="flex items-center gap-3">
+                                <input type="checkbox" onchange="calculateTotal()" value="50" class="part-checkbox w-4.5 h-4.5 text-blue-600 border-slate-300 rounded focus:ring-blue-500">
+                                <div>
+                                    <p class="text-xs font-bold text-slate-800">ฟิวส์ (แพ็คคู่ 2 ตัว)</p>
+                                    <p class="text-[10px] text-slate-500 mt-0.5">เปลี่ยนเมื่อเกิดอาการฟิวส์ขาด</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-bold text-slate-700 font-prompt">50.-</span>
+                        </label>
+
+                        <!-- Brush -->
+                        <label class="flex items-center justify-between p-3 bg-white rounded-xl border border-slate-150 cursor-pointer hover:bg-blue-50/20 transition">
+                            <div class="flex items-center gap-3">
+                                <input type="checkbox" onchange="calculateTotal()" value="500" class="part-checkbox w-4.5 h-4.5 text-blue-600 border-slate-300 rounded focus:ring-blue-500">
+                                <div>
+                                    <p class="text-xs font-bold text-slate-800">ขนแปรงปัดเศษกระดาษ</p>
+                                    <p class="text-[10px] text-slate-500 mt-0.5">เปลี่ยนเมื่อขนแปรงหลุดจนเศษไม่ปัดลงถาด</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-bold text-slate-700 font-prompt">500.-</span>
+                        </label>
+
+                        <!-- Blade Set (Heavy) -->
+                        <label class="flex items-center justify-between p-3 bg-white rounded-xl border border-slate-150 cursor-pointer hover:bg-blue-50/20 transition">
+                            <div class="flex items-center gap-3">
+                                <input type="checkbox" onchange="calculateTotal()" value="27000" class="part-checkbox w-4.5 h-4.5 text-blue-600 border-slate-300 rounded focus:ring-blue-500">
+                                <div>
+                                    <p class="text-xs font-bold text-slate-800">ชุดใบมีดตัด (เหล็กแท่ง CNC ชุบแข็ง)</p>
+                                    <p class="text-[10px] text-slate-500 mt-0.5 text-rose-500 font-semibold">* เปลี่ยนเฉพาะกรณีใบมีดแตกหัก</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-bold text-slate-700 font-prompt">27,000.-</span>
+                        </label>
+
+                        <!-- Motor (Heavy) -->
+                        <label class="flex items-center justify-between p-3 bg-white rounded-xl border border-slate-150 cursor-pointer hover:bg-blue-50/20 transition">
+                            <div class="flex items-center gap-3">
+                                <input type="checkbox" onchange="calculateTotal()" value="25000" class="part-checkbox w-4.5 h-4.5 text-blue-600 border-slate-300 rounded focus:ring-blue-500">
+                                <div>
+                                    <p class="text-xs font-bold text-slate-800">Gear Motor ชุดมอเตอร์</p>
+                                    <p class="text-[10px] text-slate-500 mt-0.5 text-rose-500 font-semibold">* เปลี่ยนเฉพาะกรณีมอเตอร์ชำรุดเสียหาย</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-bold text-slate-700 font-prompt">25,000.-</span>
+                        </label>
+
+                        <!-- PM Service Check -->
+                        <label class="flex items-center justify-between p-3 bg-white rounded-xl border-2 border-dashed border-indigo-250 cursor-pointer hover:bg-indigo-50/40 transition">
+                            <div class="flex items-center gap-3">
+                                <input type="checkbox" id="calc-pm" onchange="calculateTotal()" value="1000" class="part-checkbox w-4.5 h-4.5 text-indigo-600 border-slate-300 rounded focus:ring-indigo-500">
+                                <div>
+                                    <p class="text-xs font-bold text-indigo-950">บริการตรวจเช็คสภาพเครื่อง (Preventive Maintenance)</p>
+                                    <p class="text-[10px] text-indigo-500 mt-0.5 font-semibold">แนะนำทำทุกๆ 3 หรือ 6 เดือน</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-bold text-indigo-950 font-prompt">1,000.-</span>
+                        </label>
+                    </div>
+
+                    <!-- Calculator Total Box -->
+                    <div class="mt-4 p-4 bg-slate-900 text-white rounded-2xl flex flex-col gap-2 font-prompt">
+                        <div class="flex justify-between items-center text-xs opacity-90">
+                            <span>ราคาก่อน VAT (7%)</span>
+                            <span id="price-before-vat" class="font-bold">0.00 บาท</span>
+                        </div>
+                        <div class="flex justify-between items-center text-xs opacity-90">
+                            <span>ภาษีมูลค่าเพิ่ม VAT (7%)</span>
+                            <span id="vat-amount" class="font-bold">0.00 บาท</span>
+                        </div>
+                        <hr class="border-white/10 my-1">
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm font-bold">ประมาณการยอดสุทธิ</span>
+                            <span id="price-total" class="text-lg font-bold text-emerald-400">0.00 บาท</span>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- STICKY FOOTER CTA PANEL (LINE FRIENDLY) -->
+        <div class="absolute bottom-0 left-0 right-0 p-4 bg-white/95 backdrop-blur-md border-t border-slate-100 flex gap-2.5 z-40">
+            <!-- Secondary Action: Open Help Dialog -->
+            <button onclick="openHelpModal()" class="w-12 h-12 bg-slate-100 text-slate-700 hover:bg-slate-200 active:scale-95 transition-all duration-200 rounded-xl flex items-center justify-center">
+                <i data-lucide="help-circle" class="w-6 h-6"></i>
+            </button>
+            <!-- Primary Action: LINE Contact Simulation -->
+            <button onclick="triggerLineContact()" class="flex-1 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold font-prompt text-sm rounded-xl py-3.5 shadow-lg shadow-emerald-500/20 flex items-center justify-center gap-2 active:scale-95 transition-all duration-200">
+                <i data-lucide="message-square" class="w-5 h-5"></i>
+                <span>ติดต่อขอรับบริการ / จองคิว PM</span>
+            </button>
+        </div>
+
+        <!-- MOCKUP CUSTOM TOAST MODAL (NO ALERT WINDOWS) -->
+        <div id="custom-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm transition-all duration-300">
+            <div class="bg-white rounded-3xl p-6 w-full max-w-sm shadow-2xl relative transform scale-95 transition-all duration-300">
+                <button onclick="closeModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600"><i data-lucide="x" class="w-6 h-6"></i></button>
+                
+                <div class="text-center mt-2">
+                    <div class="w-16 h-16 bg-emerald-50 text-emerald-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="message-circle" class="w-8 h-8"></i>
+                    </div>
+                    <h4 class="font-prompt font-bold text-lg text-slate-900" id="modal-title">ระบบกำลังนำทางไปที่ LINE</h4>
+                    <p class="text-xs text-slate-500 mt-2 leading-relaxed" id="modal-desc">กรุณาระบุเลข Serial Number ของท่าน และอาการเบื้องต้น หรือวันที่สะดวกนัดหมายบริการ PM ต่อเจ้าหน้าที่บริการหลังการขาย</p>
+                    
+                    <button onclick="closeModal()" class="w-full bg-slate-900 hover:bg-slate-800 text-white font-prompt font-medium text-xs py-3.5 rounded-xl mt-6 transition active:scale-95">
+                        ตกลง, ดำเนินการต่อ
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- SCRIPT LOGIC FOR TAB SWITCH & CALCULATION -->
+    <script>
+        // Init Lucide Icons
+        lucide.createIcons();
+
+        // Interactive Tab Switcher
+        function switchTab(tabId) {
+            // Hide all section content
+            document.getElementById('content-warranty').classList.add('hidden');
+            document.getElementById('content-care').classList.add('hidden');
+            document.getElementById('content-parts').classList.add('hidden');
+            
+            // Reset Tab UI
+            const tabs = ['tab-warranty', 'tab-care', 'tab-parts'];
+            tabs.forEach(t => {
+                const el = document.getElementById(t);
+                el.classList.remove('border-blue-600', 'text-blue-600');
+                el.classList.add('border-transparent', 'text-slate-500');
+            });
+
+            // Show active tab and modify styles
+            if (tabId === 'warranty') {
+                document.getElementById('content-warranty').classList.remove('hidden');
+                document.getElementById('tab-warranty').classList.add('border-blue-600', 'text-blue-600');
+                document.getElementById('tab-warranty').classList.remove('border-transparent', 'text-slate-500');
+            } else if (tabId === 'care') {
+                document.getElementById('content-care').classList.remove('hidden');
+                document.getElementById('tab-care').classList.add('border-blue-600', 'text-blue-600');
+                document.getElementById('tab-care').classList.remove('border-transparent', 'text-slate-500');
+            } else if (tabId === 'parts') {
+                document.getElementById('content-parts').classList.remove('hidden');
+                document.getElementById('tab-parts').classList.add('border-blue-600', 'text-blue-600');
+                document.getElementById('tab-parts').classList.remove('border-transparent', 'text-slate-500');
+            }
+        }
+
+        // Live Cost Estimator calculation
+        function calculateTotal() {
+            let sum = 0;
+            const checkboxes = document.querySelectorAll('.part-checkbox');
+            
+            checkboxes.forEach(cb => {
+                if (cb.checked) {
+                    sum += parseFloat(cb.value);
+                }
+            });
+
+            const vat = sum * 0.07;
+            const total = sum + vat;
+
+            // Formatter helper
+            const formatter = new Intl.NumberFormat('th-TH', {
+                style: 'currency',
+                currency: 'THB',
+                minimumFractionDigits: 2
+            });
+
+            // Update DOM text
+            document.getElementById('price-before-vat').textContent = formatter.format(sum);
+            document.getElementById('vat-amount').textContent = formatter.format(vat);
+            document.getElementById('price-total').textContent = formatter.format(total);
+        }
+
+        // Trigger Line Simulation
+        function triggerLineContact() {
+            const modal = document.getElementById('custom-modal');
+            const title = document.getElementById('modal-title');
+            const desc = document.getElementById('modal-desc');
+
+            title.textContent = "เชื่อมต่อระบบบริการลูกค้า";
+            desc.innerHTML = "ระบุเลข <strong>Serial Number</strong> เครื่องของคุณ เพื่อการตรวจสอบสิทธิ์การรับประกันที่รวดเร็วยิ่งขึ้นเมื่อพูดคุยกับทีมช่างเทคนิค";
+            
+            modal.classList.remove('hidden');
+        }
+
+        function openHelpModal() {
+            const modal = document.getElementById('custom-modal');
+            const title = document.getElementById('modal-title');
+            const desc = document.getElementById('modal-desc');
+
+            title.textContent = "ข้อสงสัยเพิ่มเติม?";
+            desc.innerHTML = "<strong>ติดต่อแอดมินหรือศูนย์บริการ:</strong><br>• วันทำการ: จันทร์ - ศุกร์ (09:00 - 18:00 น.)<br>• บริการนอกสถานที่มีค่าเข้าเช็คเครื่อง 1,000.- / ครั้ง<br>• ลูกค้ารับผิดชอบเฉพาะค่าขนส่งเครื่องมายังศูนย์บริการ";
+            
+            modal.classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('custom-modal').classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
